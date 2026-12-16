@@ -6,7 +6,7 @@ import { initScene } from '../shared/ui/scene.js';
 const store = createPlantStore();
 
 initScene();
-initPlantList(document.getElementById('plant-list'), store, document.getElementById('status'));
+initPlantList(document.getElementById('plant-list'), store, document.getElementById('status'), document.getElementById('sort'));
 keepFresh(store);
 
 document.getElementById('reset').addEventListener('click', () => {
